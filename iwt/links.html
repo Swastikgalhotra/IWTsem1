@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINKS</title>
+    <style>
+        .parent p{ color: blue;}
+        div p{color: green;}
+        div > p{color: red;}
+        /* unvisited link */
+        a:link{ color: red;background-color: aqua;}
+        /* visited link */
+        a:visited{color:green;}
+        /* mouse over link */
+        a:hover{color: hotpink; }
+        /* selected link */
+        a:active{color:blue;}
+    </style>
+</head>
+<body>
+    <div>
+        <section>
+            <p> Paragragh inside section inside div</p>
+        </section>
+    </div>
+    <div class="parent"> 
+        <P> Hello guys</P>
+    </div>
+    <div> 
+        <P>Diect Child paragragh</P>
+    <section>
+        <P>
+        Nested program 
+      </P>
+    </section>
+    </div>
+    <A href="csstypes.html" target="_blank">Welcome to Chitkara University</A>
+
+</body>
+</html>
